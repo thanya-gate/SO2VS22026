@@ -52,7 +52,11 @@ static int handler_pre(struct kprobe *p, struct pt_regs *regs) {
 		return 0;
 
     if(strncmp(path, directorio, strlen(directorio)) != 0) //si el valor de path es igual al valor de directorio
+    {
+        //pr_info("Ejecutable fuera del directorio vigilado: %s\n", path); //se imprime el valor de path
         return 0; 
+    }
+       //return 0; 
     pr_info("Ejecutando: %s\n", path); //se imprime el valor de path
 
 
