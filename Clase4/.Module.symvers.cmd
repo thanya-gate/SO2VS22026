@@ -1,1 +1,0 @@
-savedcmd_/home/thani/SO2VS22026/Clase4/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/thani/SO2VS22026/Clase4/Module.symvers -T /home/thani/SO2VS22026/Clase4/modules.order -i Module.symvers -e 
