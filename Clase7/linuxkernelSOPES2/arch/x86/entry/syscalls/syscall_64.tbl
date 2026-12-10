@@ -431,6 +431,7 @@
 547	x32	pwritev2		compat_sys_pwritev64v2
 
 548	common	get_ram_info		sys_get_ram_info
+549	common  get_swap_info   sys_get_swap_info
 
 # This is the end of the legacy x32 range.  Numbers 548 and above are
 # not special and are not to be used for x32-specific syscalls.

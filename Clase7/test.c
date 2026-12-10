@@ -28,5 +28,17 @@ int main() {
     printf("Free RAM: %lu bytes\n", info.free);
     printf("Cache RAM: %lu bytes\n", info.cache );
 
+    struct swap_info sinfo;
+    long rets = syscall(601, &sinfo);
+    if (rets == -1) {
+        perror("Error al llamar la syscall swap");
+        return EXIT_FAILURE;
+    }
+
+    printf("Total Swap: %lu bytes\n", sinfo.total);
+    printf("Used Swap: %lu bytes\n", sinfo.used);
+    printf("Free Swap: %lu bytes\n", sinfo.free);
+    printf("Swap Unit: %u bytes\n", sinfo.mem_unit);
+
     return EXIT_SUCCESS;
 }
