@@ -5,6 +5,7 @@
 #include <linux/sysinfo.h>
 #include <linux/uaccess.h>
 #include <linux/string.h>
+#include <linux/swap.h>
 
 struct ram_info {
     unsigned long total;
